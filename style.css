@@ -1,0 +1,80 @@
+/* stili generali della pagina */
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: #f8fafc;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+/* stile del contenitore SVG */
+svg {
+  background-color: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  max-width: 100%;
+  height: auto;
+}
+
+/* stile per le etichette di testo degli edifici */
+.label {
+  font-size: 14px;
+  font-weight: bold;
+  fill: #ffffff;
+  text-anchor: middle;
+  dominant-baseline: middle;
+  pointer-events: none;
+}
+
+/* =========================================
+   NUOVI STILI PER GLI EDIFICI
+   ========================================= */
+
+/* Aggiungiamo un bordo personalizzato a tutti gli edifici */
+#layer-edifici rect {
+  stroke: #0f172a;       /* Bordo scuro */
+  stroke-width: 3px;     /* Spessore del bordo */
+  transition: opacity 0.2s ease;
+}
+
+/* Effetto interattivo: si illuminano se ci passi sopra */
+#layer-edifici rect:hover {
+  opacity: 0.85;
+  cursor: pointer;
+}
+
+/* Colori di riempimento gestiti via CSS invece che in HTML */
+#edificio-uffici rect {
+  fill: #1e3a8a;
+}
+
+#edificio-aule rect {
+  fill: #2563eb;
+}
+
+#edificio-laboratori rect {
+  fill: #7c3aed;
+}
+
+#edificio-mensa rect {
+  fill: #ea580c;
+}
+
+#edificio-palestra rect {
+  fill: #dc2626;
+}
+
+#edificio-biblioteca rect {
+  fill: #10b981; /* Verde smeraldo per distinguerla dal resto */
+}
